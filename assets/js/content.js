@@ -171,7 +171,9 @@ const CONTENT = {
             "in Death Note and of Philip J. Fry in Futurama.",
           "Working in a team of thirteen meant most of the job was keeping the game readable. " +
             "We agreed on what a level should teach before building it, and cut anything that " +
-            "pulled attention away from the light."
+            "pulled attention away from the light.",
+          "The project went as far as its own merch: a holographic sticker sheet bringing " +
+            "together the characters, the matches and the animals of the game."
         ],
         fr: [
           "Stjerne est un jeu de plateforme inspiré du conte La Petite Fille aux allumettes.",
@@ -179,7 +181,9 @@ const CONTENT = {
             "Light Yagami dans Death Note et de Philip J. Fry dans Futurama.",
           "À treize, l'essentiel du travail a consisté à garder le jeu lisible. On se mettait " +
             "d'accord sur ce qu'un niveau devait apprendre avant de le construire, et on " +
-            "coupait tout ce qui détournait l'attention de la lumière."
+            "coupait tout ce qui détournait l'attention de la lumière.",
+          "Le projet est allé jusqu'à son propre merch : une planche de stickers " +
+            "holographiques qui réunit les personnages, les allumettes et les animaux du jeu."
         ]
       },
       contributions: {
@@ -204,7 +208,10 @@ const CONTENT = {
         "assets/img/stjerne.jpg",
         { src: "assets/img/stjerne-blizzard.png",
           caption: { en: "The blizzard brick: wind curves, forces and timings exposed in the inspector, so a level designer can retune a storm on the spot.",
-                     fr: "La brique « blizzard » : courbes de vent, forces et timings exposés dans l'inspecteur, pour qu'un level designer rerègle une tempête sur place." } }
+                     fr: "La brique « blizzard » : courbes de vent, forces et timings exposés dans l'inspecteur, pour qu'un level designer rerègle une tempête sur place." } },
+        { src: "assets/img/stjerne-stickers.jpg",
+          caption: { en: "The merch: a printed holographic sticker sheet, with the star costume, the match, the cat and the mice taken straight from the game.",
+                     fr: "Le merch : une planche de stickers holographiques imprimée, avec le costume d'étoile, l'allumette, le chat et les souris repris du jeu." } }
       ],
       links: []
     },

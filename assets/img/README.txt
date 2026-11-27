@@ -11,6 +11,7 @@ Images du site. Elles sont toutes la, rien a telecharger.
   plink-town-bumper.png      Scriptable Object d'un bumper (Plink Town)
   plink-town-ressource.png   Scriptable Object d'une ressource (Plink Town)
   stjerne-blizzard.png       la brique "blizzard" dans l'inspecteur (Stjerne)
+  stjerne-stickers.jpg       le merch : la planche de stickers (Stjerne)
   dorian.jpg                 photo de la page "a propos"
   favicon.ico, favicon-32.png, favicon-192.png
                              icone de l'onglet (l'etoile de Stjerne)
